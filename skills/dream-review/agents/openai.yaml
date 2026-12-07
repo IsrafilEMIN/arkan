@@ -1,3 +1,0 @@
-interface:
-  display_name: "Dream review"
-  short_description: "Review the nightly dream report and hand accepted proposals to agent-config"
